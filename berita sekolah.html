@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita Sekolah</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff; /* Diubah menjadi putih */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            background-color: #ffffff;
+            border: 1px solid #dad2d2;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            background-color: #85e4ff; /* Tetap biru muda untuk header */
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .navigation {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+            background-color: #0062ff; /* Tetap biru tua untuk navigasi */
+            padding: 10px;
+            border-radius: 4px;
+        }
+        .navigation a {
+            text-decoration: none;
+            color: #333;
+            padding: 10px 15px;
+            border: 1px solid #0048ff;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+            cursor: pointer;
+        }
+        .navigation a:hover {
+            background-color: #e0e0e0;
+        }
+        .navigation a.active {
+            background-color: #00a2ff; /* Tetap hitam ketika diklik */
+            color: white;
+        }
+        .content-section {
+            display: none;
+        }
+        .content-section.active {
+            display: block;
+        }
+        .news-content {
+            margin-bottom: 20px;
+        }
+        .news-item {
+            margin-bottom: 15px;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: flex-start;
+        }
+        .news-item img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-right: 15px;
+        }
+        .news-item .text {
+            flex: 1;
+        }
+        .footer {
+            text-align: center;
+            color: #666;
+            margin-top: 20px;
+        }
+        .beranda-content {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .beranda-content h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .beranda-content p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .visi-misi {
+            text-align: left;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .visi-misi h3 {
+            margin-top: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Bagian 1: Header -->
+        <div class="section header">
+            <h1>BERITA SMK NEGERI 1 CERME</h1>
+            <p>Selamat datang di halaman berita sekolah kami. Temukan informasi terkini tentang kegiatan dan acara di sekolah.</p>
+        </div>
+
+        <!-- Bagian 2: Navigasi -->
+        <div class="section navigation">
+            <a href="#" onclick="showSection('beranda')" class="active">Beranda</a>
+            <a href="#" onclick="showSection('berita')">Berita</a>
+            <a href="#" onclick="showSection('kegiatan')">Kegiatan</a>
+        </div>
+
+        <!-- Bagian 3: Konten Beranda -->
+        <div id="beranda" class="section content-section active">
+            <div class="beranda-content">
+                <h2>Selamat Datang di Website Resmi SMKN 1 CERME</h2>
+                <p>SMKN 1 CERME adalah lembaga pendidikan yang berkomitmen mencetak Tenaga Kerja Menengah Profesional, Cerdas, Bermoral, dan Berdaya Saing Global.</p>
+            </div>
+            <div class="visi-misi">
+                <h3>Visi</h3>
+                <p>Mencetak Tenaga Kerja Menengah Profesional, Cerdas, Bermoral, dan Berdaya Saing Global.</p>
+                <h3>Misi</h3>
+                <ul>
+                    <li>Menggunakan kurikulum sekolah nasional</li>
+                    <li>Menggunakan sinkronisasi kurikulum dengan DU/DI nasional maupun internasional untuk pengembangan pembelajaran berkelanjutan</li>
+                    <li>Mengembangkan sistem pembelajaran dan manajemen sekolah berbasis ICT</li>
+                    <li>Mengembangkan pengadaan sarana prasarana yang memadai dan mengikuti perkembangan teknologi</li>
+                    <li>Meningkatkan profesionalisme tenaga pendidik dan kependidikan</li>
+                    <li>Mengembangkan sistem kewirausahaan/entrepreneurship melalui unit pengelolaan jasa</li>
+                    <li>Mengembangkan kondisi sekolah sesuai dengan norma budaya dan norma agama</li>
+                    <li>Mengembangkan sistem pelayanan kepada pelanggan secara berkelanjutan sesuai dengan sistem manajemen mutu yang telah ditetapkan</li>
+                </ul>
+                <p>SMK Negeri 1 Cerme telah memiliki sembilan kompetensi keahlian diantaranya:</p>
+                <ol>
+                    <li>Teknik Instalasi Tenaga Listrik (TITL) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Teknik Pendinginan dan Tata Udara (PTU) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Teknik Kimia Industri (KI) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Teknik Komputer dan Jaringan (TKJ) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Tata Boga (TB) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Multimedia (MM) ditempuh dalam tiga tahun masa belajar</li> 
+                    <li>Teknik Kimia Analisis (KA) ditempuh dalam empat tahun masa belajar</li>
+                    <li>Teknik Otomasi Industri (TOI) ditempuh dalam tiga tahun masa belajar</li>
+                    <li>Analisis Pengujian Laboratorium (APL) ditempuh dalam tiga tahun masa belajar</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Bagian 4: Berita -->
+        <div id="berita" class="section content-section">
+            <h2>Berita Terbaru</h2>
+            <div class="news-content">
+                <div class="news-item">
+                    <img src="pesantren.jpeg" alt="Upacara Hari Kemerdekaan">
+                    <div class="text">
+                        <h3>Pesantren Ramadhan dan Santunan Anak Yatim di SMKN 1 CERME Berlangsung Khidmat</h3>
+                        <p>Dalam rangka menyemarakkan bulan suci Ramadhan 1446 H,SMKN 1 CERME mengadakan kegiatan Pesantren Ramadhan sekaligus Santunan Anak Yatim pada Senin,27 Maret 2023.
+                           Kegiatan diisi dengan tadarus Al-Qur’an, tausiyah, dan doa bersama.
+                           Acara santunan diberikan kepada anak-anak yatim sebagai wujud kepedulian sosial dan kasih sayang antar sesama.
+                           Melalui kegiatan ini, diharapkan para siswa dapat menumbuhkan rasa empati, berbagi, serta memperkuat keimanan di bulan penuh berkah.</p>
+                        <small>Tanggal: 27 Maret 2023</small>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <img src="programgurutamu.jpeg" alt="PROGRAMGURUTAMU">
+                    <div class="text">
+                        <h3>Program Guru Tamu di SMKN 1 CERME Berjalan Lancar dan Inspiratif</h3>
+                        <p>Pada Senin,30 October 2023, SMKN 1 CERME melaksanakan kegiatan Program Guru Tamu yang diikuti oleh seluruh siswa.
+                           Kegiatan ini menghadirkan seorang pemateri yang memberikan motivasi dan wawasan baru bagi para peserta.
+                           Melalui kegiatan ini, diharapkan siswa dapat memperoleh pengalaman belajar yang berbeda serta menambah semangat dalam meraih prestasi</p>
+                        <small>Tanggal: 30 October 2023</small>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <img src="apelpramuka.jpeg" alt="APELPRAMUKA">
+                    <div class="text">
+                        <h3>Apel Hari Pramuka di SMKN 1 CERME Berlangsung Khidmat</h3>
+                        <p>Dalam rangka memperingati Hari Pramuka ke-64, SMKN 1 CERME menggelar apel peringatan pada Kamis 14 Agustus 2025.
+                           Kegiatan berlangsung khidmat di halaman sekolah dan diikuti oleh seluruh siswa, guru, serta pembina Pramuka.
+                           Dengan semangat Pramuka, mari terus berkarya, berkolaborasi, dan membangun ketahanan bangsa! Pramuka bukan hanya tentang baris-berbaris, tetapi tentang karakter, kedisiplinan, dan kepedulian terhadap sesama.
+                           Salam Pramuka!</p>
+                        <small>Tanggal: 14 Agustus 2025</small>
+                    </div>
+                </div>
+                <div class="news-item">
+                    <img src="lomba.jpeg" alt="LOMBA17AGUSTUS">
+                    <div class="text">
+                        <h3>Semarak Lomba 17 Agustusan di SMKN 1 CERME Meriah dan Penuh Semangat</h3>
+                        <p>Dalam rangka memperingati Hari Ulang Tahun ke-80 Kemerdekaan Republik Indonesia,SMKN 1 CERME menggelar berbagai lomba pada 11-17 Agutus 2025.
+                           Seluruh siswa dan guru mengikuti kegiatan dengan penuh antusias.
+                           Beragam lomba seperti lomba estafet,Lomba Orasi,Lomba Poster Manual & Digital,Lomba Video Kreatif ,Lomba Ranking 1,lomba voli,Dan Lomba Gobak Sodor, membuat suasana semakin meriah.
+                           Kegiatan ini bertujuan menumbuhkan semangat kebersamaan, sportivitas, dan nasionalisme di kalangan siswa..</p>
+                        <small>Tanggal: 11-17 Agustus 2025</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian 5: Kegiatan Sekolah -->
+        <div id="kegiatan" class="section content-section">
+            <h2>Kegiatan Sekolah</h2>
+            <table>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Kegiatan</th>
+                    <th>Jenis Kegiatan</th>
+                    <th>Waktu Pelaksanaan</th>
+                    <th>Keterangan</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Upacara Bendera</td>
+                    <td>Rutin</td>
+                    <td>Setiap Hari Senin</td>
+                    <td>Menumbuhkan disiplin dan nasionalisme</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Upacara Pramuka</td>
+                    <td>Tahunan</td>
+                    <td>Setiap Hari Pramuka</td>
+                    <td>Melatih tanggung jawab an semangat kebersamaan</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Pesantren Ramadhan</td>
+                    <td>Tahunan</td>
+                    <td>Bulan Ramadhan</td>
+                    <td>Menumbuhkan iman dan karakter islami</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Lomba 17 Agustusan</td>
+                    <td>Tahunan</td>
+                    <td>Agustus</td>
+                    <td>Memeriahkan HUT RI dan melatih sportivitas</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Santunan Anak Yatim</td>
+                    <td>Sosial</td>
+                    <td>Ramadhan</td>
+                    <td>Menumbuhkan kepedulian terhadap sesama</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Bagian 7: Footer -->
+        <div class="section footer">
+            <p>Copyright © 2021  SMK Negeri 1 Cerme Gresik.Semua hak dilindungi.</p>
+            <p>Hubungi kami: smkn1cermegresik@yahoo.co.id | Telepon:(031) 7992471, (031) 7994569</p>
+        </div>
+    </div>
+     <script>
+        function showSection(sectionId) {
+            // Sembunyikan semua section
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Tampilkan section yang dipilih
+            const activeSection = document.getElementById(sectionId);
+            if (activeSection) {
+                activeSection.classList.add('active');
+            }
+
+            // Update navigasi aktif
+            const navLinks = document.querySelectorAll('.navigation a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
